@@ -1472,9 +1472,9 @@ export async function processJsonDataAsync(
     
     // Build metadata
     const metadata: Metadata = {
-      market_name: 'Normothermic Machine Perfusion Market',
+      market_name: 'EPDM (Ethylene Propylene Diene Monomer) Market',
       market_type: 'Market Analysis',
-      industry: 'Healthcare & Pharmaceuticals',
+      industry: 'Chemicals & Materials',
       years: allYears,
       start_year: startYear,
       base_year: baseYear,

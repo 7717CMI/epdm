@@ -1,28 +1,66 @@
 {
   "Global": {
-    "By Type": {
-      "Sub-Normothermic Perfusion (20–34°C)": {},
-      "Warm or Normothermic Perfusion (35–37°C)": {}
+    "By Product Type": {
+      "ENB (Ethylidene Norbornene)": {},
+      "DCPD (Dicyclopentadiene)": {},
+      "Others (HD (1,4-Hexadiene), etc.)": {}
     },
-    "By Organ Type": {
-      "Liver": {},
-      "Heart": {},
-      "Lung": {},
-      "Kidney": {},
-      "Others (Pancreas, Small bowel / Intestine, Composite Tissues / Limb Perfusion (emerging use cases))": {}
+    "By Manufacturing Process": {
+      "Solution Polymerization": {},
+      "Suspension Polymerization": {},
+      "Bulk Polymerization": {}
     },
-    "Application / Use Case": {
-      "Organ Preservation": {},
-      "Viability Assessment": {},
-      "Physiologic Transport": {},
-      "Reconditioning Marginal Organs": {},
-      "Others (Research Use / Protocol development)": {}
+    "By Grade": {
+      "Standard EPDM": {},
+      "Modified EPDM": {}
     },
-    "By End User": {
-      "Hospitals & Clinics": {},
-      "Specialty Clinic/Centers": {},
-      "Transplant Centers": {},
-      "Others (Research Institutes/Centers, Organ Procurement Organizations, etc.)": {}
+    "By Distribution Channel": {
+      "Direct": {},
+      "Indirect (Via Distributors)": {}
+    },
+    "By End Use Application": {
+      "Automotive TPV Components": {
+        "Weatherstrips (door, roof, trunk)": {},
+        "Door seals & glass run channels": {},
+        "Hood seals & cowl panel seals": {},
+        "Air-intake ducts & turbo hoses": {},
+        "Cooling system hoses": {},
+        "Other (Under-hood gaskets & seals, etc.)": {}
+      },
+      "Construction & Infrastructure TPV Applications": {
+        "Roofing membranes & sheets": {},
+        "Window & door sealing systems": {},
+        "Expansion joint covers": {},
+        "Curtain wall gaskets": {},
+        "Pipe & duct sealing profiles": {},
+        "Other (Waterproofing profiles, etc.)": {}
+      },
+      "Electrical & Electronics TPV Applications": {
+        "Wire & cable insulation": {},
+        "Cable jacketing & sheathing": {},
+        "Transformer seals & gaskets": {},
+        "Electrical connector seals": {},
+        "Flexible conduits": {},
+        "Others (Cable management profiles, etc.)": {}
+      },
+      "Industrial TPV Products": {
+        "Industrial hoses & tubing": {},
+        "Conveyor belt covers": {},
+        "Sealing profiles for machinery": {},
+        "Pump & valve seals": {},
+        "Others (Flexible couplings, etc.)": {}
+      },
+      "Consumer Goods TPV Applications": {
+        "Appliance gaskets": {},
+        "Sporting goods grips & handles": {},
+        "Soft-touch consumer product housings": {},
+        "Personal care product components": {},
+        "Others (Footwear components, etc.)": {}
+      },
+      "Others": {
+        "Plastics modification & impact modification": {},
+        "Polymer blends & compounds": {}
+      }
     },
     "By Region": {
       "North America": {
